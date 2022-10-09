@@ -20,6 +20,7 @@ Produces 0.2 Money per click
 Tier 1 Factory
 ### Trivia:
 If you have 5 Water Factories, It will generate 1 money per second unlike with 1 Water Factory, getting 1 money per 5 seconds
-## Let's Talk Tiers
+## Tree Factory
+# Let's Talk Tiers
 
-Tiers are basically progression in Factory Maker.
+Tiers are basically progression in Factory Maker. (see [Roadmap](https://github.com/ReinIsNOTaDev/factory-maker/wiki/The-Roadmap#factories))
