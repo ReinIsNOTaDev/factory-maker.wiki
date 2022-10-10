@@ -15,4 +15,6 @@ V4 was the biggest Update so far, adding 4 more factories (I heard clay lowers y
 **Trivia:**
 I made this changelog (or new changelog) then.
 ## V5 (October 10, 2022)
-V5 added 10 more factories.
+V5 added over 10 more factories.
+**Trivia:**
+This was when I thought of plans for the first beta.
