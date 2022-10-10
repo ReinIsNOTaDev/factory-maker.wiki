@@ -14,3 +14,5 @@ This was when I made my first Quality Control mistake, Making Tree Factory Air c
 V4 was the biggest Update so far, adding 4 more factories (I heard clay lowers your income??), making This whole wiki, and Releasing the Game in [r/idlegamemaker](https://www.reddit.com/r/idlegamemaker/)
 **Trivia:**
 I made this changelog (or new changelog) then.
+## V5 (October 10, 2022)
+V5 added 10 more factories.
