@@ -1,5 +1,6 @@
 # Factory Maker
 ## Factories
+Our goal is to get All the Factories in alpha, and then add art and balance the thing in beta (and also complete the project.)
 ### Tier 1:
 Dirt
 
