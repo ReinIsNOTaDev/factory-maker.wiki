@@ -27,6 +27,10 @@ The Tree Factory is the First Tier 2 Factory in the game requiring to produce ma
 Produces 1 money per second
 Costs 10 money
 Tier 2 Factory
+Requires:
+5 Dirt Factory Clicks
+5 Water Factories
+### 
 # Let's Talk Tiers
 
 Tiers are basically progression in Factory Maker. (see [Roadmap](https://github.com/ReinIsNOTaDev/factory-maker/wiki/The-Roadmap#factories))
