@@ -40,4 +40,4 @@ Both Versions (alpha and beta) are changing names.
 Alpha will turn to Beta (progressive) and yes, I made Progressive as name in THIS COMMIT;
 And Beta will turn to Beta (upgrade).
 ## A new (much better) future System
-A rewrite is in action, in [rewrite-1-live](https://github.com/ReinIsNOTaDev/factory-maker/tree/rewrite-1-live), and will release mid Q1 2023.
+A rewrite is in action, in [rewrite-1-live](https://github.com/ReinIsNOTaDev/factory-maker/tree/rewrite-1-live), and will release mid Q1 2023. (how about Q1 2025?)
